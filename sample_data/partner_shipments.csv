@@ -1,0 +1,12 @@
+ConsignmentId,Customer,From,To,ShippedQty,DispatchDate
+sh-1001,ACME CORP.,Mumbai,Dubai,100,2026-03-10
+SH-1002,Globex Ltd,Chennai,Singapore,258,2026-03-10
+SH-1003,Initech,Bengaluru,London,80,2026-03-11
+SH-1004,Umbrella Inc,Delhi,Frankfurt,500,2026-03-11
+SH-1005,Hooli,Mumbai,New York,60,12/03/2026
+SH-1006,Stark Industries,Pune,Tokyo,120,2026-03-12
+SH-1007,Wayne Enterprises,Kolkata,Melbourne,90,2026-03-13
+SH-1009,Soylent Co,Mumbai,Dubai,75,2026-03-14
+SH-1009,Soylent Co,Mumbai,Dubai,75,2026-03-14
+SH-1010,Cyberdyne,Chennai,Seoul,40,2026-03-14
+SH-1099,Pied Piper,Bengaluru,Austin,10,2026-03-15
