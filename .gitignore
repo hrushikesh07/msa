@@ -1,0 +1,80 @@
+# ================================
+# AI Data Intelligence & Validation Copilot
+# ================================
+
+# Environment variables and secrets
+.env
+.env.*
+!.env.example
+!.env.*.example
+
+# Node.js / Angular
+node_modules/
+dist/
+.angular/
+.npm/
+*.tsbuildinfo
+coverage/
+
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.coverage
+.coverage.*
+htmlcov/
+
+# Python virtual environments
+.venv/
+venv/
+env/
+ENV/
+
+# Build / packaging artifacts
+build/
+.eggs/
+*.egg-info/
+.wheels/
+
+# Runtime data, uploaded files, generated outputs and local databases
+backend/data/
+backend/uploads/
+backend/storage/
+backend/outputs/
+*.db
+*.sqlite
+*.sqlite3
+
+# Logs and temporary files
+*.log
+logs/
+tmp/
+temp/
+*.tmp
+
+# Docker local overrides / volumes
+.env.docker
+
+# Editor and IDE files
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# Operating system files
+.DS_Store
+.DS_Store?
+._*
+.Spotlight-V100
+.Trashes
+ehthumbs.db
+Thumbs.db
+
+# Test / tooling caches
+.cache/
+.parcel-cache/
+.eslintcache
